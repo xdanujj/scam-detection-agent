@@ -1,0 +1,65 @@
+{
+  "score": 65,
+  "risk_level": "HIGH",
+  "verdict": "High Risk",
+  "summary": "The message shows multiple high-risk scam indicators (5 detected). Treat with extreme caution.",
+  "reasons": [
+    "Suspicious TLD: claim-prize-now.xyz",
+    "Urgency language",
+    "Pressure tactics",
+    "Fake reward / offer",
+    "Asks for money"
+  ],
+  "recommended_actions": [
+    "Do not click any links in the message.",
+    "Do not share personal or financial information.",
+    "Never share OTP, PIN, or CVV with anyone.",
+    "Block the sender immediately.",
+    "Report to your bank if financial details were shared."
+  ],
+  "modules": {
+    "safe_browsing": {
+      "safe": true,
+      "unsafe_urls": [],
+      "threats": [],
+      "error": null
+    },
+    "rbi": {
+      "matched": false,
+      "confidence": 0,
+      "registered": false,
+      "matched_name": null,
+      "queried_companies": [],
+      "error": null
+    },
+    "domain": {
+      "domains_checked": 1,
+      "results": [
+        {
+          "domain": "claim-prize-now.xyz",
+          "creation_date": null,
+          "expiry_date": null,
+          "registrar": null,
+          "domain_age_days": null,
+          "domain_risk": "high",
+          "suspicious_tld": true
+        }
+      ],
+      "highest_risk": "high",
+      "error": null
+    },
+    "llm": {
+      "urgency": true,
+      "pressure_language": true,
+      "asks_for_money": true,
+      "asks_bank_details": false,
+      "asks_otp": false,
+      "fake_offer": true,
+      "reward_scam": true,
+      "phishing": false,
+      "confidence": 0.97,
+      "reason": "Message claims a large prize, demands immediate payment of a fee, uses urgent language, and provides a suspicious link, typical of a fake reward/advance-fee scam.",
+      "error": null
+    }
+  }
+}
